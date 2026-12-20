@@ -1,0 +1,17 @@
+{
+  "name": "lab-kombat-bvn",
+  "version": "1.0.0",
+  "description": "LAB KOMBAT: 9 Nhà Khoa Học - Game đối kháng 2D phong cách BVN",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "test": "vitest run"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.2",
+    "vite": "^6.0.5",
+    "vitest": "^2.1.8"
+  }
+}
